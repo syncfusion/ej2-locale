@@ -845,7 +845,8 @@
       "Automatic": "Automatic",
       "Manual": "Manual",
       "CalcSheetTip": "Calculate the active sheet",
-      "CalcWorkbookTip": "Calculate the entire workbook"
+      "CalcWorkbookTip": "Calculate the entire workbook",
+      "ExcelXlsb": "Microsoft Excel Binary Workbook"
     },
     "filemanager": {
       "NewFolder": "New folder",
